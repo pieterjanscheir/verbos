@@ -2,7 +2,9 @@
 
 A fast, browsable reference for **Brazilian Portuguese verb conjugations**. Search a verb, pick a type, and see it conjugated across five tenses with example sentences in Portuguese and English.
 
-Built with Next.js (App Router), React 19, Tailwind CSS v4, and Framer Motion.
+Live: <https://verbos.scheir.eu>
+
+Built with Next.js 16 (App Router), React 19, Tailwind CSS v4, and Framer Motion.
 
 ## Features
 
@@ -12,7 +14,7 @@ Built with Next.js (App Router), React 19, Tailwind CSS v4, and Framer Motion.
 - **Search** by infinitive or English meaning.
 - **Filter** by verb type: all / `-ar` / `-er` / `-ir` / irregular.
 - **Keyboard navigation** — `/` focuses search, `↑`/`↓` move through the list, `Esc` clears search.
-- **Deep links** — the selected verb is stored in the URL hash (e.g. `/#falar`), so links are shareable and back/forward works.
+- **Deep links** — the selected verb is stored in the URL hash (e.g. `/#falar`), so links are shareable. Picking a verb replaces the address and adds no history entry.
 - **Light & dark mode**, persisted across visits, with a responsive layout for mobile and desktop.
 
 ## Getting Started
